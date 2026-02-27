@@ -1,0 +1,4 @@
+cnn_sent_model.h5
+IMDB Dataset.csv.zip
+__pycache__/
+*.pyc
